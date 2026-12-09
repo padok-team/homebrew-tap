@@ -6,20 +6,20 @@ require_relative "download_strategy"
 class Baywatchdog < Formula
   desc ""
   homepage "https://github.com/padok-team/baywatchdog"
-  version "0.33.0"
+  version "0.34.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/padok-team/baywatchdog/releases/download/v0.33.0/baywatchdog_0.33.0_darwin_amd64.tar.gz", using: GitHubPrivateRepositoryReleaseDownloadStrategy
-      sha256 "41191404bc064db0e5b52b39f6991ac7ff6b5f250ea10f07b8ecf8a4e4fffcd7"
+      url "https://github.com/padok-team/baywatchdog/releases/download/v0.34.0/baywatchdog_0.34.0_darwin_amd64.tar.gz", using: GitHubPrivateRepositoryReleaseDownloadStrategy
+      sha256 "8901a5407fc6a39ba35610e1e4248b46635313a7ec0c7f9a2a9366e5eee3ef55"
 
       define_method(:install) do
         bin.install "baywatchdog"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/padok-team/baywatchdog/releases/download/v0.33.0/baywatchdog_0.33.0_darwin_arm64.tar.gz", using: GitHubPrivateRepositoryReleaseDownloadStrategy
-      sha256 "1f7c19a74b78bb12497e9b701d00c11aa785c4d2afc9e1ae22188b099281e900"
+      url "https://github.com/padok-team/baywatchdog/releases/download/v0.34.0/baywatchdog_0.34.0_darwin_arm64.tar.gz", using: GitHubPrivateRepositoryReleaseDownloadStrategy
+      sha256 "c32f0444eb1c0ab579c76ab17ccdad2611ee0fe5cde56663270354bcddd63c76"
 
       define_method(:install) do
         bin.install "baywatchdog"
@@ -29,15 +29,15 @@ class Baywatchdog < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/padok-team/baywatchdog/releases/download/v0.33.0/baywatchdog_0.33.0_linux_amd64.tar.gz", using: GitHubPrivateRepositoryReleaseDownloadStrategy
-      sha256 "4f51ae1739a935d3e6113cdba5953e1f057ecf2471b7444d77a68307a2472765"
+      url "https://github.com/padok-team/baywatchdog/releases/download/v0.34.0/baywatchdog_0.34.0_linux_amd64.tar.gz", using: GitHubPrivateRepositoryReleaseDownloadStrategy
+      sha256 "ac47a697b01a06d3c0cc4d68821418f094e555618970bcaa44f45fc1f4ca805b"
       define_method(:install) do
         bin.install "baywatchdog"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/padok-team/baywatchdog/releases/download/v0.33.0/baywatchdog_0.33.0_linux_arm64.tar.gz", using: GitHubPrivateRepositoryReleaseDownloadStrategy
-      sha256 "7c80183535acd3664311f6519f1027b6a98cdab47e99e7b14a7d89b04950e898"
+      url "https://github.com/padok-team/baywatchdog/releases/download/v0.34.0/baywatchdog_0.34.0_linux_arm64.tar.gz", using: GitHubPrivateRepositoryReleaseDownloadStrategy
+      sha256 "b1a337dd2e4a1d8c5cc2e342fee76c37300beb5c20c77bfaf51ba03eaee5ed86"
       define_method(:install) do
         bin.install "baywatchdog"
       end
